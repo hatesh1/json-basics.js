@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Mastery | Technical Reference</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <span class="badge">JavaScript Reference</span>
+            <h1>JSON Basics & Implementation</h1>
+            <p>Mastering Data Interchange and State Management</p>
+        </header>
+
+        <div class="card">
+            <h2>What is JSON?</h2>
+            <p>JSON (JavaScript Object Notation) is a <strong>lightweight</strong> format used for data exchange between
+                a Client (Frontend) and a Server (Backend).</p>
+        </div>
+
+        <div class="card">
+            <h2>JSON Structure Example</h2>
+            <pre><code>{
+  "id": 101,
+  "name": "Hatesh Lakhani",
+  "role": "Software Engineer",
+  "skills": ["JavaScript", "React", "Node.js", "Java"],
+  "experience": 1,
+  "isActive": true,
+  "address": {
+    "city": "Karachi",
+    "state": "Sindh",
+    "country": "Pakistan"
+  }
+}</code></pre>
+        </div>
+
+        <div class="card">
+            <h2>Why JSON over XML?</h2>
+            <ul>
+                <li><strong>Human Readable:</strong> Easy to read and understand.</li>
+                <li><strong>Fast Parsing:</strong> Computers can parse it quickly.</li>
+                <li><strong>Language Independent:</strong> Works with Java, Python, PHP, and more.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Core Implementation</h2>
+            <p>JavaScript uses two main functions:</p>
+            <div class="code-note">
+                <strong>1. JSON.parse():</strong> Converts a JSON string into a JavaScript object.
+            </div>
+            <div class="code-note">
+                <strong>2. JSON.stringify():</strong> Converts a JavaScript object into a JSON string.
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Real-World Utility</h2>
+            <p>Backend (Node/Python) always communicates with Frontend (JS) using JSON. Common use cases:</p>
+            <ul>
+                <li><strong>API Communications:</strong> Data exchange between applications.</li>
+                <li><strong>Persistent Storage:</strong> Saving data in LocalStorage.</li>
+                <li><strong>Configurations:</strong> Storing software settings.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>JSON Strings vs JS Objects</h2>
+            <p>Understanding this difference is very important:</p>
+            <div class="grid-notes">
+                <div class="json-string-card">
+                    <strong>JSON String</strong>
+                    <p>Keys must be in <strong>double quotes (" ")</strong>.</p>
+                    <code>'{"name": "Hatesh"}'</code>
+                </div>
+                <div class="js-object-card">
+                    <strong>JS Object</strong>
+                    <p>Quotes for keys are <strong>optional</strong>.</p>
+                    <code>{ name: "Hatesh" }</code>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Quick Summary</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Format</td>
+                        <td>Text-based & Light-weight</td>
+                    </tr>
+                    <tr>
+                        <td>Structure</td>
+                        <td>Key-Value Pairs ("key": "value")</td>
+                    </tr>
+                    <tr>
+                        <td>Compatibility</td>
+                        <td>Works with almost all languages (Universal)</td>
+                    </tr>
+                    <tr>
+                        <td>Storage</td>
+                        <td>Used in LocalStorage, APIs, and Config files</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card note-card">
+            <p><em>Open your browser <strong>Console (F12)</strong> to see JSON logic in action!</em></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
